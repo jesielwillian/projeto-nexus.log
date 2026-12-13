@@ -6,10 +6,10 @@
 
 **Website institucional de transporte, logística e rastreamento**
 
-![HTML5](https://img.shields.io/badge/HTML5-estrutura-e34f26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-estilos-1572b6?logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-vanilla-f7df1e?logo=javascript&logoColor=111)
-![Status](https://img.shields.io/badge/status-front--end%20demonstrativo-0D87CD)
+![HTML5](https://img.shields.io/badge/HTML5-ESTRUTURA-0D87CD?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-ESTILOS-0D87CD?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JAVASCRIPT-VANILLA-0D87CD?style=for-the-badge&logo=javascript&logoColor=white)
+![Status](https://img.shields.io/badge/STATUS-DEMONSTRATIVO-0D87CD?style=for-the-badge&logo=github&logoColor=white)
 
 </div>
 
